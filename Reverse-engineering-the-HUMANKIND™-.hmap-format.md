@@ -78,7 +78,7 @@ Bits: 0x00000F00
 
 ### NaturalWonderTexture
 
-Bits: 0x0000001F
+Bits: 0x0000000F
 
 > Index of the natural wonder between 0 and 13. A wonders can occupy several map cells.
 
