@@ -33,7 +33,7 @@ Bits: 0x0000000F
 
 > Height index. Seems that only values in range [2-8] are actually used.
 
-Bits: 0x0000001F
+Bits: 0x0000000F
 
 0. _unused_
 0. _unused_
