@@ -74,7 +74,7 @@ Bits: 0x00000F00
 
 ### ZonesTexture
 
-> Territory index in <TerritoryDatabase>
+> Territory index in **TerritoryDatabase**
 
 Bits: 0x000000FF
 
