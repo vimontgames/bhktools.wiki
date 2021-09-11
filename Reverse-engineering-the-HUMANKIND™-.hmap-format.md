@@ -21,7 +21,7 @@ The most interesting file is Save.hms that contains the actual map data. If you 
 
 Do not panic, only two steps are actually needed to read this data:
 1. Decode from Base64 using a library like [base64](https://github.com/terrakuh/base64)
-2. Uncompress from the PNG format using a library like [stp](https://github.com/nothings/stb)
+2. Uncompress from the PNG format using a library like [stb](https://github.com/nothings/stb)
 
 How can we know? 
 1. The "Length" field does not match the size of the data so we could guess that some 7 bits encoding was used (couldn't directly store binary as it's a text file anyway) so base64 was one of the easiest and the most common pick.
