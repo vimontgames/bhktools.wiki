@@ -54,7 +54,7 @@ Bits: 0x0000001F
 
 Bits: 0x00000F00
 
-> Tile type.
+> Tile type. Seems like value '0' is unused.
 
 0. _unused_
 0. Coastal Water
@@ -64,7 +64,7 @@ Bits: 0x00000F00
 0. Mountain
 0. Snowy Moutain
 0. Ocean
-0. ¨Prairie
+0. Prairie
 0. Rocky Field
 0. Rocky Forest
 0. Sterile
