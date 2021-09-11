@@ -27,3 +27,61 @@ How can we know?
 1. The "Length" field does not match the size of the data so we could guess that some 7 bits encoding was used (couldn't directly store binary as it's a text file anyway) so base64 was one of the easiest and the most common pick.
 2. The data starts with "iVBOR". Once decoded, it stands for "PNG".
 
+### ElevationTexture
+
+Bits: 0x0000000F
+
+> Height index. Seems that only values in range [2-8] are actually used.
+
+Bits: 0x0000001F
+
+0. _unused_
+0. _unused_
+0. Ocean
+0. Shallow water
+0. Sea level+1
+0. Sea level+2
+0. Sea level+3
+0. Sea level+4
+0. Sea level+5
+0. _unused_
+0. _unused_
+0. _unused_
+0. _unused_
+0. _unused_
+0. _unused_
+0. _unused_
+
+
+### ZonesTexture
+
+### POITexture
+
+### NaturalWonderTexture
+
+Bits: 0x0000001F
+
+> Index of the natural wonder between 0 and 13. A wonders can occupy several map cells.
+
+0. "DanakilDesert",       
+0. "GreatBarrierReef",    
+0. "GreatBlueHole",       
+0. "HalongBay",           
+0. "KawahIjen",           
+0. "LakeBaikal",          
+0. "LakeHillier",         
+0. "MountEverest",        
+0. "MountMulu",           
+0. "MountRoraima",        
+0. "MountVesuvius",       
+0. "PeritorMorenoGlacier",
+0. "Vinicuna",            
+0. "Yellowstone",         
+
+### LandmarksTexture
+
+### RiverTexture
+
+### VisibilityTexture
+
+### MatchingSeedTexture
