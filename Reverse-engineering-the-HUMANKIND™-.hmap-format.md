@@ -25,5 +25,5 @@ Do not panic, only two steps are actually needed to read this data:
 
 How can we know? 
 1. The "Length" field does not match the size of the data so we could guess that some 7 bits encoding was used (couldn't directly store binary as it's a text file anyway) so base64 was one of the easiest and the most common pick.
-2. The data starts with "iVBOR" that is typical, if you google it you will see that it's typical of a .png file, and once decoded it will stand for "PNG".
+2. The data starts with "iVBOR". Once decoded, it stands for "PNG".
 
