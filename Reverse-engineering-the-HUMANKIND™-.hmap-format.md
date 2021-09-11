@@ -52,6 +52,25 @@ Bits: 0x0000001F
 0. _unused_
 0. _unused_
 
+Bits: 0x00000F00
+
+> Tile type.
+
+0. _unused_
+0. Coastal Water
+0. Dry Grass
+0. Forest
+0. Lake
+0. Mountain
+0. Snowy Moutain
+0. Ocean
+0. ¨Prairie
+0. Rocky Field
+0. Rocky Forest
+0. Sterile
+0. Stone Field
+0. Wasteland
+0. Woodland
 
 ### ZonesTexture
 
