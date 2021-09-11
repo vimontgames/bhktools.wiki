@@ -74,7 +74,48 @@ Bits: 0x00000F00
 
 ### ZonesTexture
 
+> Territory index in <TerritoryDatabase>
+
+Bits: 0x000000FF
+
 ### POITexture
+
+Bits: 0x000000FF
+
+> Strategic Resources.
+
+25. Horse
+25. Copper
+25. Iron
+25. Coal
+25. Salpetre
+25. Oil
+25. Aluminium
+25. Uranium
+
+> Luxury Resources.
+
+33. Salt
+33. Sage
+33. Coffee
+33. Tea
+33. Saffron
+33. Dye
+33. Ebony
+33. Marble
+33. Obsidian
+33. Silk
+33. Incense
+33. Porcelain
+33. Pearls
+33. Gold
+33. Gemstone
+33. Ambergris
+33. Papyrus
+33. Lead
+33. Mercury
+33. Silver
+33. Weapon
 
 ### NaturalWonderTexture
 
