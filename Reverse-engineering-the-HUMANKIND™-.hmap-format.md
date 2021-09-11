@@ -27,13 +27,12 @@ How can we know?
 1. The "Length" field does not match the size of the data so we could guess that some 7 bits encoding was used (couldn't directly store binary as it's a text file anyway) so base64 was one of the easiest and the most common pick.
 2. The data starts with "iVBOR". Once decoded, it stands for "PNG".
 
+
 ### ElevationTexture
 
 Bits: 0x0000000F
 
 > Height index. Seems that only values in range [2-8] are actually used.
-
-Bits: 0x0000000F
 
 0. _unused_
 0. _unused_
@@ -72,17 +71,20 @@ Bits: 0x00000F00
 0. Wasteland
 0. Woodland
 
+
 ### ZonesTexture
+
+Bits: 0x000000FF
 
 > Territory index in **TerritoryDatabase**
 
-Bits: 0x000000FF
 
 ### LandmarksTexture
 
+Bits: 0x000000FF
+
 > Territory index in **LandmarkDatabase**
 
-Bits: 0x000000FF
 
 ### POITexture
 
@@ -126,6 +128,7 @@ Bits: 0x000000FF
 
 33. Weapon
 
+
 ### NaturalWonderTexture
 
 Bits: 0x0000000F
@@ -147,8 +150,11 @@ Bits: 0x0000000F
 0. "Vinicuna",            
 0. "Yellowstone",         
 
+
 ### RiverTexture
 
+
 ### VisibilityTexture
+
 
 ### MatchingSeedTexture
