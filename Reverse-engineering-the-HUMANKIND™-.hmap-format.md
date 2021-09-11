@@ -78,6 +78,12 @@ Bits: 0x00000F00
 
 Bits: 0x000000FF
 
+### LandmarksTexture
+
+> Territory index in **LandmarkDatabase**
+
+Bits: 0x000000FF
+
 ### POITexture
 
 Bits: 0x000000FF
@@ -137,8 +143,6 @@ Bits: 0x0000000F
 0. "PeritorMorenoGlacier",
 0. "Vinicuna",            
 0. "Yellowstone",         
-
-### LandmarksTexture
 
 ### RiverTexture
 
