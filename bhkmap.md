@@ -1,1 +1,0 @@
-An unofficial map editor for Humankind.
