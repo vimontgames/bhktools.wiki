@@ -121,6 +121,9 @@ Bits: 0x000000FF
 33. Lead
 33. Mercury
 33. Silver
+
+> Other Resources.
+
 33. Weapon
 
 ### NaturalWonderTexture
