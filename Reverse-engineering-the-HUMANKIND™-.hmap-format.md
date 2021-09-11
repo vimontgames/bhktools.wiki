@@ -54,7 +54,7 @@ Bits: 0x0000001F
 
 Bits: 0x00000F00
 
-> Tile type. Seems like value '0' is unused.
+> Tile type. Seems that value '0' is unused.
 
 0. _unused_
 0. Coastal Water
